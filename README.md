@@ -66,7 +66,7 @@ The script is a one-click launcher for [scrcpy](https://github.com/Genymobile/sc
 Open `Dex.bat` in Notepad and edit this line near the top:
 
 ```bat
-set "SCRCPY_DIR=C:\Users\Parthiv Dave\Downloads\scrcpy-win64-v3.3.4\scrcpy-win64-v3.3.4"
+set "SCRCPY_DIR=C:\Users\<you>\Downloads\scrcpy-win64-v3.3.4\scrcpy-win64-v3.3.4"
 ```
 
 Change it to the folder from step 1. Keep the quotes.
