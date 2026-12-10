@@ -4,7 +4,7 @@ setlocal EnableExtensions EnableDelayedExpansion
 :: ==========================================================
 :: CONFIGURATION
 :: ==========================================================
-set "SCRCPY_DIR=C:\Users\Parthiv Dave\Downloads\scrcpy-win64-v3.3.4\scrcpy-win64-v3.3.4"
+set "SCRCPY_DIR=C:\Users\<you>\Downloads\scrcpy-win64-v3.3.4\scrcpy-win64-v3.3.4"
 set "PORT=5555"
 
 :: 1 = normal window with Minimize / Maximize / Close buttons
